@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Untuk Lia 🤍</title>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 600px;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px;
+    background-color: white;
+    color: #ff4b7d;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffe4ec;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Lia, Maafin Aku 🤍</h1>
+
+    <p>
+    Aku tau aku salah.  
+    Aku mungkin bikin kamu kecewa, kesel, atau bahkan capek sama sikap aku.
+    </p>
+
+    <p>
+    Tapi satu hal yang gak pernah berubah —  
+    aku sayang kamu.
+    </p>
+
+    <p>
+    Aku gak mau kehilangan kamu cuma karena kesalahan yang harusnya bisa aku perbaiki.
+    Kalau kamu masih kasih aku kesempatan, aku bakal buktiin aku bisa lebih baik.
+    </p>
+
+    <button onclick="alert('Terima kasih masih ada buat aku, Lia ❤️')">
+        Klik kalau kamu masih sayang aku
+    </button>
+</div>
+
+</body>
+</html>
